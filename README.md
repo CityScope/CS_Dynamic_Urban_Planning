@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Archived project.** CityScope no longer maintains this repository or provides security updates. The code and documentation are here for reference. Review the dependencies before running the code.
+>
+> [Explore other CityScope projects](https://github.com/CityScope)
+
 # CS_Dynamic_Urban_Planning
 Dynamic Urban Planning: An Agent-Based Model Coupling Mobility Mode and Housing Choice.
 
